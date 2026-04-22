@@ -1,0 +1,26 @@
+# Hackathon private notes
+HACKATHON_TODO.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+*.egg-info/
+
+# Database
+skillfit.db
+*.db
+
+# Media uploads
+media/
+
+# Node
+frontend/node_modules/
+frontend/build/
+
+# Misc
+.DS_Store
+*.log
